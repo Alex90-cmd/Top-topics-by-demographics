@@ -95,18 +95,6 @@ This hybrid approach improves topic interpretability compared to raw frequency a
 <li>Scikit-learn (TF-IDF, LDA)</li>
 </ul>
 
-<h2>🚀 How to Run</h2>
-<ol>
-<li>Download the dataset and place it in the project directory</li>
-<li>Run notebooks in order:
-  <ul>
-    <li>script-for-segmentation.ipynb</li>
-    <li>all_strategies_and_their_tfidfs.ipynb</li>
-  </ul>
-</li>
-<li>Review outputs and extracted topics per demographic</li>
-</ol>
-
 <h2>📈 Key Outcome</h2>
 <p>
 The project demonstrates how to:
@@ -118,8 +106,3 @@ The project demonstrates how to:
 <li>Identify dominant discussion topics across user groups</li>
 </ul>
 
-<h2>📌 Notes</h2>
-<ul>
-<li>Topic interpretation is partially manual due to LDA limitations</li>
-<li>Results depend on preprocessing choices and parameter tuning</li>
-</ul>
